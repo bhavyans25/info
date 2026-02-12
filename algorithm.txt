@@ -1,2 +1,3 @@
 Definition of an Algorithm
-An algorithm is a finite sequence of well-defined instructions designed to solve a problem or perform a computation. It provides a step-by-step procedure that transforms input into output, ensuring the task is completed in a logical and efficient manner. Algorithms are the foundation of computer science, mathematics, and data processing, enabling automation and problem-solving across diverse fields
+
+An algorithm is a finite sequence of well-defined instructions designed to solve a problem or perform a computation. It provides a step-by-step procedure that transforms input into output, ensuring the task is completed in a logical and efficient manner. Algorithms are the foundation of computer science, mathematics, and data processing, enabling automation 
